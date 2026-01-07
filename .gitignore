@@ -1,0 +1,8 @@
+*.class
+__pycache__/
+*.db
+*.log
+*.class
+__pycache__/
+*.db
+*.log
